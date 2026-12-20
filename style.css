@@ -112,6 +112,8 @@ h3 { font-size: 23px; margin: 28px 0 6px; color: var(--gold); }
   color: var(--gold);
   font: 600 16px/1 var(--sans);
 }
+a.badge { background: var(--gold); color: var(--night); text-decoration: none; }
+a.badge:hover { background: var(--cream); color: var(--night); }
 
 .gallery {
   display: flex;
