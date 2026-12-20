@@ -115,6 +115,18 @@ h3 { font-size: 23px; margin: 28px 0 6px; color: var(--gold); }
 a.badge { background: var(--gold); color: var(--night); text-decoration: none; }
 a.badge:hover { background: var(--cream); color: var(--night); }
 
+.shelf {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 680px;
+  margin: 26px auto 0;
+  padding: 0;
+  list-style: none;
+  font: 500 19px/1.6 var(--serif);
+}
+.shelf li:not(:last-child)::after { content: "·"; margin: 0 10px; color: var(--gold); }
+
 .gallery {
   display: flex;
   gap: 18px;
